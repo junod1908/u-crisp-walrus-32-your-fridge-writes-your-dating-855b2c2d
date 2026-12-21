@@ -7,10 +7,10 @@ lime, and an apology cake whose wording becomes the invitation.
 
 import os
 
+CONTENTS = "LaCroix, one lime, and a cake that says ‘Sorry for the confusion’"
 LINE = (
-    "My human is a catch: he stocks me with LaCroix, one lime, and a cake "
-    "that says ‘Sorry for the confusion’; swipe right if you’re ready "
-    "to be the confusion."
+    f"My human is a catch: he stocks me with {CONTENTS}; "
+    "swipe right if you’re ready to be the confusion."
 )
 
 
